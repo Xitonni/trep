@@ -1,0 +1,16 @@
+[project]
+name = "trep-autonomous-agent"
+version = "0.1.0"
+description = "A modern autonomous AI agent scaffold with tools for web, files, code, integrations, memory, and task execution."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+trep-agent = "autonomous_agent.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
